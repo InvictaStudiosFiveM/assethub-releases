@@ -1,7 +1,7 @@
 {
   "appName": "Assethub",
   "clientId": "1578129591690596553",
-  "guildId": "1556300015994146958",
+  "guildId": "1578115773904326786",
   "roles": {
     "monthly": [
       "1564689126723420281"
@@ -16,7 +16,7 @@
     "monthlyPrice": "$15",
     "lifetimePrice": "$50",
     "storeUrl": "",
-    "invite": "https://discord.gg/Cen9jRkVE",
+    "invite": "https://discord.gg/YTwDcVR3P3",
     "download": "https://github.com/InvictaStudiosFiveM/assethub-releases/releases/latest/download/AssetHub-Setup.exe"
   },
   "activity": {
