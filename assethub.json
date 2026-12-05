@@ -18,8 +18,5 @@
     "storeUrl": "",
     "invite": "https://discord.gg/YTwDcVR3P3",
     "download": "https://github.com/InvictaStudiosFiveM/assethub-releases/releases/latest/download/AssetHub-Setup.exe"
-  },
-  "activity": {
-    "webhook": "https://discord.com/api/webhooks/1578125265446375667/gEWPvjLEqmOpe8LZUWaDd76Cjv8l_VcqzGG9TnT7ryH4M9L86L2xzGJhwzXxlEFZmJj1"
   }
 }
